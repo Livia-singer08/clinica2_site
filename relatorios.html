@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Vida+ - Relatórios</title>
+    <link rel="stylesheet" href="relatorios.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header class="top-header">
+    <div class="logo">
+        <i class="fa-solid fa-file-medical" style="color: #afbbea;"></i>
+        RELATÓRIOS DA CLÍNICA
+    </div>
+    <nav class="main-nav">
+        <a href="index.html">Voltar</a>
+    </nav>
+</header>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h3>Relatórios Disponíveis</h3>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="#historico-consultas" class="nav-item active">
+                <i class="fas fa-notes-medical"></i> Histórico de Consultas
+            </a>
+            <a href="#agenda-medico" class="nav-item">
+                <i class="fas fa-user-md"></i> Agenda do Médico
+            </a>
+            <a href="#consultas-especialidade" class="nav-item">
+                <i class="fas fa-stethoscope"></i> Por Especialidade
+            </a>
+            <a href="#total-atendimentos" class="nav-item">
+                <i class="fas fa-chart-pie"></i> Total de Atendimentos
+            </a>
+        </nav>
+    </aside>
+
+    <main class="content-area">
+        <h1>Relatórios da Clínica</h1>
+        <p class="subtitle">Selecione um relatório e visualize dados atualizados.</p>
+
+        <section id="historico-consultas" class="section-card">
+            <h3><i class="fas fa-history"></i> Histórico de Consultas por Paciente</h3>
+
+            <form class="report-form">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="pacienteHistorico">Selecione o Paciente</label>
+                        <select id="pacienteHistorico" required>
+                            <option value="">Escolha um paciente</option>
+                            <option value="1">Kauã Souza</option>
+                            <option value="2">Heloá Oliveira</option>
+                            <option value="3">Mathias Pereira</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="button" class="action-button primary-button">Gerar Relatório</button>
+            </form>
+
+            <div class="result-box">
+                <p>Consultas do paciente aparecerão aqui.</p>
+            </div>
+        </section>
+
+        <section id="agenda-medico" class="section-card">
+            <h3><i class="fas fa-calendar-check"></i> Agenda do Médico por Dia</h3>
+
+            <form class="report-form">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="medicoAgenda">Selecione o Médico</label>
+                        <select id="medicoAgenda" required>
+                            <option value="">Escolha um médico</option>
+                            <option value="1">Dr. Julian Monteiros</option>
+                            <option value="2">Dra. Amélia Medeiros</option>
+                            <option value="3">Dra. Maria Helena Fontenelle</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="dataAgenda">Data da Consulta</label>
+                        <input type="date" id="dataAgenda" required>
+                    </div>
+                </div>
+
+                <button type="button" class="action-button primary-button">Consultar Agenda</button>
+            </form>
+
+            <div class="result-box">
+                <p>A agenda do médico será exibida aqui.</p>
+            </div>
+        </section>
+
+        <section id="consultas-especialidade" class="section-card">
+            <h3><i class="fas fa-user-nurse"></i> Consultas por Especialidade</h3>
+
+            <form class="report-form">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="especialidadeSelect">Selecione a Especialidade</label>
+                        <select id="especialidadeSelect" required>
+                            <option value="">Escolha uma especialidade</option>
+                            <option value="Endocrinologia">Endocrinologia</option>
+                            <option value="Pediatria">Pediatria</option>
+                            <option value="Dermatologia">Dermatologia</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="button" class="action-button primary-button">Gerar Relatório</button>
+            </form>
+
+            <div class="result-box">
+                <p>Consultas da especialidade aparecerão aqui.</p>
+            </div>
+        </section>
+
+        <section id="total-atendimentos" class="section-card">
+            <h3><i class="fas fa-chart-line"></i> Total de Atendimentos por Médico</h3>
+
+            <p class="subtitle">Relatório com a quantidade total de consultas de cada médico.</p>
+
+            <button class="action-button primary-button">Gerar Relatório</button>
+
+            <div class="result-box">
+                <p>Os totais de atendimento aparecerão aqui.</p>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
